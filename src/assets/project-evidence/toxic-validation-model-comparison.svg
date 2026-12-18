@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="title desc">
+  <title id="title">TF-IDF classifier results on sampled validation data</title>
+  <desc id="desc">Grouped horizontal bars compare accuracy and macro F1 for six classifiers on the saved stratified sampled validation benchmark. Linear SVM has accuracy 0.854 and macro F1 0.7242. These are not final test results.</desc>
+  <style>
+    text{font-family:Arial,sans-serif;fill:#193238}.title{font-size:23px;font-weight:700}.sub{font-size:13px;fill:#536970}.label{font-size:14px}.small{font-size:11px;fill:#536970}.axis{stroke:#d1dcdf;stroke-width:1}.acc{fill:#157f72}.f1{fill:#5477a8}.value{font-size:11px;font-weight:600}.note{font-size:12px;fill:#775d19}
+  </style>
+  <rect x="1" y="1" width="958" height="578" rx="12" fill="#fff" stroke="#d9e2e4"/>
+  <text x="30" y="40" class="title">TF-IDF classifier comparison</text>
+  <text x="30" y="64" class="sub">Saved stratified sampled-validation benchmark · Accuracy and Macro-F1</text>
+  <rect x="690" y="32" width="12" height="12" rx="2" class="acc"/><text x="708" y="43" class="small">Accuracy</text>
+  <rect x="790" y="32" width="12" height="12" rx="2" class="f1"/><text x="808" y="43" class="small">Macro-F1</text>
+  <g class="small">
+    <text x="250" y="104">0.0</text><text x="376" y="104">0.2</text><text x="502" y="104">0.4</text>
+    <text x="628" y="104">0.6</text><text x="754" y="104">0.8</text><text x="880" y="104">1.0</text>
+  </g>
+  <g class="axis">
+    <line x1="260" y1="112" x2="890" y2="112"/><line x1="260" y1="112" x2="260" y2="475"/>
+    <line x1="386" y1="112" x2="386" y2="475"/><line x1="512" y1="112" x2="512" y2="475"/>
+    <line x1="638" y1="112" x2="638" y2="475"/><line x1="764" y1="112" x2="764" y2="475"/>
+    <line x1="890" y1="112" x2="890" y2="475"/>
+  </g>
+  <g class="label">
+    <text x="30" y="159">Linear SVM</text><text x="30" y="219">RBF SVM</text>
+    <text x="30" y="279">Random Forest</text><text x="30" y="339">Logistic Regression</text>
+    <text x="30" y="399">Multinomial NB</text><text x="30" y="459">Gradient Boosting</text>
+  </g>
+  <g>
+    <rect x="260" y="137" width="537.9" height="15" rx="3" class="acc"/><text x="804" y="149" class="value">0.854</text>
+    <rect x="260" y="157" width="456.2" height="15" rx="3" class="f1"/><text x="722" y="169" class="value">0.7242</text>
+    <rect x="260" y="197" width="537.4" height="15" rx="3" class="acc"/><text x="804" y="209" class="value">0.853</text>
+    <rect x="260" y="217" width="440.5" height="15" rx="3" class="f1"/><text x="707" y="229" class="value">0.6992</text>
+    <rect x="260" y="257" width="532.4" height="15" rx="3" class="acc"/><text x="799" y="269" class="value">0.845</text>
+    <rect x="260" y="277" width="436.9" height="15" rx="3" class="f1"/><text x="703" y="289" class="value">0.6935</text>
+    <rect x="260" y="317" width="534.9" height="15" rx="3" class="acc"/><text x="801" y="329" class="value">0.849</text>
+    <rect x="260" y="337" width="435.4" height="15" rx="3" class="f1"/><text x="701" y="349" class="value">0.6911</text>
+    <rect x="260" y="377" width="514.7" height="15" rx="3" class="acc"/><text x="781" y="389" class="value">0.817</text>
+    <rect x="260" y="397" width="410.5" height="15" rx="3" class="f1"/><text x="677" y="409" class="value">0.6516</text>
+    <rect x="260" y="437" width="529.2" height="15" rx="3" class="acc"/><text x="795" y="449" class="value">0.840</text>
+    <rect x="260" y="457" width="398.0" height="15" rx="3" class="f1"/><text x="665" y="469" class="value">0.6318</text>
+  </g>
+  <rect x="30" y="500" width="900" height="48" rx="7" fill="#fff7df"/>
+  <text x="46" y="521" class="note">Validation benchmark only: stratified samples of 4,000 training and 1,000 validation examples.</text>
+  <text x="46" y="539" class="note">Not a final test evaluation. Linear SVM values are Accuracy 0.854 and Macro-F1 0.7242.</text>
+</svg>
+

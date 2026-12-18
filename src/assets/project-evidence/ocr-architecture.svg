@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+<title id="title">Receipt OCR model architecture from the notebook</title>
+<desc id="desc">A grayscale sharpened 256 by 256 image is encoded by a pretrained ResNet18 adapted to one channel, projected to 512 dimensions with 2D positional encoding, then decoded into characters with a three-layer, eight-head Transformer using self-attention and cross-attention.</desc>
+<style>
+text{font-family:Arial,sans-serif;fill:#183238}.title{font-size:22px;font-weight:700}.sub{font-size:12px;fill:#587078}.box{fill:#fff;stroke:#b8c9ca;stroke-width:1.5}.head{font-size:15px;font-weight:700}.body{font-size:12px}.small{font-size:11px;fill:#587078}.arrow{stroke:#4c7778;stroke-width:2;fill:none}.tag{fill:#e9f4f1;stroke:#cae0dc}
+</style>
+<rect x="1" y="1" width="998" height="388" rx="12" fill="#f7fbfa" stroke="#d9e2e4"/>
+<text x="28" y="38" class="title">CNN–Transformer receipt OCR</text>
+<text x="28" y="60" class="sub">Architecture reconstructed from the inspected notebook; no dataset image or prediction example is embedded.</text>
+<rect x="28" y="105" width="160" height="160" rx="10" class="box"/>
+<text x="48" y="145" class="head">Input image</text><text x="48" y="171" class="body">Resize 256 × 256</text><text x="48" y="193" class="body">Grayscale</text><text x="48" y="215" class="body">UnsharpMask</text><text x="48" y="237" class="small">receipt image</text>
+<path d="M190 185 L232 185" class="arrow"/><path d="M224 178 L234 185 L224 192" class="arrow"/>
+<rect x="240" y="105" width="205" height="160" rx="10" class="box"/>
+<text x="260" y="145" class="head">CNN encoder</text><text x="260" y="171" class="body">Pretrained ResNet18</text><text x="260" y="193" class="body">1-channel first layer</text><text x="260" y="215" class="body">512-d projection</text><text x="260" y="237" class="small">2D positional encoding</text>
+<path d="M447 185 L489 185" class="arrow"/><path d="M481 178 L491 185 L481 192" class="arrow"/>
+<rect x="498" y="105" width="235" height="160" rx="10" class="box"/>
+<text x="518" y="145" class="head">Transformer decoder</text><text x="518" y="171" class="body">3 layers · 8 attention heads</text><text x="518" y="193" class="body">Causal character self-attention</text><text x="518" y="215" class="body">Image cross-attention</text><text x="518" y="237" class="small">1D positional encoding</text>
+<path d="M735 185 L777 185" class="arrow"/><path d="M769 178 L779 185 L769 192" class="arrow"/>
+<rect x="786" y="105" width="185" height="160" rx="10" class="box"/>
+<text x="806" y="145" class="head">Text sequence</text><text x="806" y="171" class="body">Character vocabulary</text><text x="806" y="193" class="body">SOS / EOS / PAD / UNK</text><text x="806" y="215" class="body">Greedy decoding</text><text x="806" y="237" class="small">max length 1,350</text>
+<rect x="28" y="302" width="943" height="48" rx="8" class="tag"/>
+<text x="48" y="332" class="body">Training uses token-level cross-entropy with PAD ignored and early stopping; the notebook uses the test loader for that validation loop.</text>
+</svg>

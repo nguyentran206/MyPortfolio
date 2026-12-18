@@ -1,16 +1,41 @@
-# React + Vite
+# Tran Thi Thao Nguyen — Applied AI Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React and Vite portfolio featuring five selected project case studies across applied AI, machine learning, NLP, computer vision, optimization, and distributed data processing.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Requirements: Node.js and npm.
 
-## React Compiler
+```sh
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Vite prints a local URL (usually `http://localhost:5173`). To create and inspect the production bundle:
 
-## Expanding the ESLint configuration
+```sh
+npm run build
+npm run preview
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Run the configured linter with:
+
+```sh
+npm run lint
+```
+
+## Portfolio structure
+
+- `src/data/projects.js` is the single source for project cards, case studies, display order, technologies, assets, and resource links.
+- `src/pages/Home.jsx` contains the hero, two confirmed featured projects, capabilities, education, and contact call to action.
+- `src/pages/Projects.jsx` renders the five selected projects.
+- `src/pages/ProjectDetail.jsx` and `src/components/CaseStudyLayout.jsx` render the project-specific detail routes.
+- `src/assets/project-evidence/` contains approved diagrams and project-generated visuals used by the site.
+
+To add or reorder a project, update its record and `visibility`/`featuredOrder` in `src/data/projects.js`. The third project remains selected but is not a homepage feature until its individual contribution and final result table are confirmed. Projects without a confirmed contribution statement omit that section.
+
+## Content boundaries
+
+Project cards and case studies are maintained in `src/data/projects.js`. Keep evaluation context beside metrics. Do not describe validation output as test performance, claim time-window feasibility in the current routing implementation, claim independent OCR accuracy, or state PageRank convergence under the saved run.
+
+The homepage omits a CV download because no current CV file was available. Graduation status is not stated. Project repositories and the translation checkpoint/demo links were checked for HTTP availability during implementation; the demo is described as an application demo, not production model serving.

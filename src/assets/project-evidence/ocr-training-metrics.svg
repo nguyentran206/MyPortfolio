@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="570" viewBox="0 0 980 570" role="img" aria-labelledby="title desc">
+<title id="title">OCR saved training run metrics</title>
+<desc id="desc">Training and loader loss decrease over 25 epochs. Token-level accuracy on the loader used for validation reaches 0.6304. The notebook passes its test loader into the validation and early-stopping function, so this is not an independent test result.</desc>
+<style>
+text{font-family:Arial,sans-serif;fill:#193238}.title{font-size:22px;font-weight:700}.sub{font-size:12px;fill:#566d73}.panel{fill:#fff;stroke:#d9e2e4}.pt{font-size:14px;font-weight:700}.small{font-size:11px;fill:#566d73}.axis{stroke:#d4dfe1;stroke-width:1}.train{stroke:#168577;fill:none;stroke-width:2.5}.val{stroke:#516f9e;fill:none;stroke-width:2.5}.acc{stroke:#d38b28;fill:none;stroke-width:2.5}.warning{font-size:12px;fill:#7b5714}
+</style>
+<rect x="1" y="1" width="978" height="568" rx="12" fill="#f8fbfb" stroke="#d9e2e4"/>
+<text x="28" y="36" class="title">OCR training run · saved notebook outputs</text>
+<text x="28" y="58" class="sub">25 recorded epochs · character-token accuracy, not full-line exact match or CER/WER</text>
+<rect x="25" y="78" width="450" height="360" rx="9" class="panel"/><rect x="495" y="78" width="460" height="360" rx="9" class="panel"/>
+<text x="45" y="107" class="pt">Loss</text><text x="515" y="107" class="pt">Token accuracy</text>
+<g class="small"><text x="86" y="128">Train loss</text><text x="173" y="128">Loader loss</text></g>
+<line x1="67" y1="124" x2="82" y2="124" class="train"/><line x1="154" y1="124" x2="169" y2="124" class="val"/>
+<line x1="547" y1="124" x2="562" y2="124" class="acc"/><text x="568" y="128" class="small">Loader token accuracy</text>
+<line x1="64" y1="130" x2="448" y2="130" class="axis"/><line x1="535" y1="130" x2="925" y2="130" class="axis"/><text x="35" y="134" class="small">3</text>
+<line x1="64" y1="190" x2="448" y2="190" class="axis"/><line x1="535" y1="190" x2="925" y2="190" class="axis"/><text x="35" y="194" class="small">2.4</text>
+<line x1="64" y1="250" x2="448" y2="250" class="axis"/><line x1="535" y1="250" x2="925" y2="250" class="axis"/><text x="35" y="254" class="small">1.8</text>
+<line x1="64" y1="310" x2="448" y2="310" class="axis"/><line x1="535" y1="310" x2="925" y2="310" class="axis"/><text x="35" y="314" class="small">1.2</text>
+<line x1="64" y1="375" x2="448" y2="375" class="axis"/><line x1="535" y1="375" x2="925" y2="375" class="axis"/><text x="35" y="379" class="small">0.5</text>
+<line x1="64" y1="130" x2="64" y2="375" class="axis"/><line x1="535" y1="130" x2="535" y2="375" class="axis"/>
+<path d="M64.0,140.4 L80.0,181.1 L96.0,195.9 L112.0,210.4 L128.0,222.4 L144.0,233.8 L160.0,244.2 L176.0,254.9 L192.0,265.0 L208.0,275.2 L224.0,284.2 L240.0,292.2 L256.0,300.9 L272.0,306.9 L288.0,314.0 L304.0,319.7 L320.0,325.6 L336.0,330.4 L352.0,335.4 L368.0,340.0 L384.0,343.9 L400.0,348.0 L416.0,351.9 L432.0,355.6 L448.0,359.1" class="train"/><path d="M64.0,172.7 L80.0,187.2 L96.0,202.3 L112.0,213.1 L128.0,221.7 L144.0,228.3 L160.0,236.3 L176.0,243.8 L192.0,250.6 L208.0,256.9 L224.0,261.5 L240.0,266.1 L256.0,268.0 L272.0,273.8 L288.0,274.1 L304.0,277.5 L320.0,280.2 L336.0,278.7 L352.0,281.3 L368.0,282.2 L384.0,281.2 L400.0,280.8 L416.0,279.7 L432.0,281.2 L448.0,278.7" class="val"/><path d="M535.0,348.0 L551.3,329.9 L567.5,310.9 L583.8,296.2 L600.0,283.4 L616.3,272.8 L632.5,260.4 L648.8,247.7 L665.0,235.5 L681.3,224.7 L697.5,216.0 L713.8,208.8 L730.0,201.1 L746.3,194.2 L762.5,191.8 L778.8,184.7 L795.0,181.4 L811.3,179.0 L827.5,173.8 L843.8,171.7 L860.0,168.8 L876.3,166.8 L892.5,166.9 L908.8,164.8 L925.0,164.1" class="acc"/>
+<circle cx="448" cy="359.075" r="4" fill="#168577"/><circle cx="448" cy="278.7444" r="4" fill="#516f9e"/><circle cx="925" cy="164.10399999999998" r="4" fill="#d38b28"/>
+<g class="small"><text x="60" y="398">1</text><text x="244" y="398">13</text><text x="438" y="398">25</text><text x="531" y="398">1</text><text x="717" y="398">13</text><text x="914" y="398">25</text><text x="215" y="421">Epoch</text><text x="689" y="421">Epoch</text></g>
+<rect x="25" y="458" width="930" height="84" rx="8" fill="#fff4dc"/>
+<text x="43" y="482" class="warning">Important evaluation caveat</text>
+<text x="43" y="503" class="warning">The notebook passes test_loader into the validation and early-stopping routine. These curves do not represent an independent validation/test evaluation.</text>
+<text x="43" y="524" class="warning">The final logged token accuracy is 0.6304; the lowest loader loss is 1.4465 at epoch 20 (token accuracy 0.6149).</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">Vietnamese toxic comment classification workflow</title>
+  <desc id="desc">ViHSD and supplementary training examples pass through Vietnamese text normalization and tokenization, TF-IDF feature extraction, six classifier comparisons, and validation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#29243d"/><stop offset="1" stop-color="#452c50"/></linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1l9 5-9 5" fill="none" stroke="#ffc66d" stroke-width="2"/></marker>
+    <style>.h{font:700 34px system-ui,sans-serif;fill:#fff8f0}.s{font:500 17px system-ui,sans-serif;fill:#d3c8dc}.t{font:650 20px system-ui,sans-serif;fill:#fff8f0}.c{font:500 15px system-ui,sans-serif;fill:#ded4e4}.box{fill:#503759;stroke:#90739b;stroke-width:2}.hi{fill:#5c3d51;stroke:#ffc66d;stroke-width:2}.line{stroke:#ffc66d;stroke-width:3;fill:none;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect width="1200" height="640" rx="28" fill="url(#bg)"/>
+  <text x="64" y="76" class="h">Vietnamese Toxic Comment Classification</text>
+  <text x="64" y="112" class="s">Data preparation and TF-IDF model comparison</text>
+  <rect x="60" y="200" width="220" height="132" rx="18" class="box"/><text x="84" y="244" class="t">Training data</text><text x="84" y="279" class="c">ViHSD + selected</text><text x="84" y="304" class="c">supplementary examples</text>
+  <path d="M288 266h50" class="line"/>
+  <rect x="348" y="200" width="225" height="132" rx="18" class="box"/><text x="372" y="244" class="t">Vietnamese text</text><text x="372" y="279" class="c">Normalize · tokenize</text><text x="372" y="304" class="c">PyVi · clean</text>
+  <path d="M581 266h50" class="line"/>
+  <rect x="641" y="200" width="190" height="132" rx="18" class="hi"/><text x="667" y="244" class="t">TF-IDF</text><text x="667" y="279" class="c">Up to 5,000</text><text x="667" y="304" class="c">word features</text>
+  <path d="M839 266h50" class="line"/>
+  <rect x="899" y="200" width="240" height="132" rx="18" class="box"/><text x="922" y="244" class="t">Compare models</text><text x="922" y="279" class="c">6 classifiers</text><text x="922" y="304" class="c">Sampled validation + CV</text>
+  <rect x="275" y="398" width="650" height="90" rx="18" class="box"/><text x="310" y="438" class="t">Binary output</text><text x="310" y="468" class="c">Toxic · Not Toxic</text><text x="638" y="454" class="c">Validation protocols are distinct; no final test result saved</text>
+  <path d="M1018 340v34h-400v18" class="line"/>
+  <text x="64" y="572" class="c">Diagram of the inspected notebook workflow · not a performance result</text>
+</svg>

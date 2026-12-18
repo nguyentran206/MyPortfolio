@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">Vietnamese to English translation workflow</title>
+  <desc id="desc">Parallel text is prepared and tokenized, then used for ViT5 supervised fine-tuning and optional preference optimization before inference through a FastAPI service and Next.js interface.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102b3f"/><stop offset="1" stop-color="#173c50"/></linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1l9 5-9 5" fill="none" stroke="#64d9c3" stroke-width="2"/></marker>
+    <style>.h{font:700 34px system-ui,sans-serif;fill:#f3f7fb}.s{font:500 17px system-ui,sans-serif;fill:#b9cbd6}.t{font:650 20px system-ui,sans-serif;fill:#f3f7fb}.c{font:500 15px system-ui,sans-serif;fill:#c6d6df}.box{fill:#1b4659;stroke:#4c8293;stroke-width:2}.hi{fill:#214c54;stroke:#64d9c3;stroke-width:2}.line{stroke:#64d9c3;stroke-width:3;fill:none;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect width="1200" height="640" rx="28" fill="url(#bg)"/>
+  <text x="64" y="76" class="h">Vietnamese → English Translation</text>
+  <text x="64" y="112" class="s">ViT5 training workflow and application path</text>
+  <rect x="60" y="185" width="210" height="118" rx="18" class="box"/><text x="82" y="228" class="t">Parallel data</text><text x="82" y="261" class="c">Vietnamese ↔ English</text>
+  <path d="M278 244h54" class="line"/>
+  <rect x="342" y="185" width="220" height="118" rx="18" class="box"/><text x="365" y="228" class="t">Prepare &amp; tokenize</text><text x="365" y="261" class="c">Clean · prefix · truncate</text>
+  <path d="M570 244h54" class="line"/>
+  <rect x="634" y="185" width="220" height="118" rx="18" class="hi"/><text x="658" y="228" class="t">ViT5-base SFT</text><text x="658" y="261" class="c">4 supervised configurations</text>
+  <path d="M862 244h54" class="line"/>
+  <rect x="926" y="185" width="214" height="118" rx="18" class="box"/><text x="950" y="228" class="t">Inference</text><text x="950" y="261" class="c">FastAPI · Next.js</text>
+  <path d="M744 312v67" class="line"/>
+  <rect x="574" y="394" width="340" height="112" rx="18" class="box"/><text x="600" y="438" class="t">Preference optimization</text><text x="600" y="472" class="c">2 DPO runs · 4,712 preference records</text>
+  <text x="64" y="572" class="c">Diagram of the inspected workflow · not a performance result</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+<title id="title">PageRank crawl-to-ranking pipeline</title>
+<desc id="desc">The notebook crawls the it.tdtu.edu.vn domain, normalizes and filters URLs, stores source-destination edges, reads the edge CSV into PySpark, and iterates PageRank with beta 0.85. The saved run stops at 14 iterations before its 1e-5 threshold.</desc>
+<style>
+text{font-family:Arial,sans-serif;fill:#183238}.title{font-size:22px;font-weight:700}.sub{font-size:12px;fill:#587078}.box{fill:#fff;stroke:#b8c9ca;stroke-width:1.5}.head{font-size:15px;font-weight:700}.body{font-size:12px}.small{font-size:11px;fill:#587078}.arrow{stroke:#4c7778;stroke-width:2;fill:none}.warn{fill:#fff4dc;stroke:#ead29a}.warning{font-size:12px;fill:#775514}
+</style>
+<rect x="1" y="1" width="998" height="358" rx="12" fill="#f7fbfa" stroke="#d9e2e4"/>
+<text x="28" y="38" class="title">Web crawl to PageRank</text>
+<text x="28" y="60" class="sub">Pipeline represented from the local PySpark notebook; the saved graph contains 423 pages and 6,373 edges.</text>
+<rect x="28" y="105" width="190" height="132" rx="10" class="box"/>
+<text x="48" y="143" class="head">Domain crawl</text><text x="48" y="168" class="body">requests + BeautifulSoup</text><text x="48" y="190" class="body">same-host links only</text><text x="48" y="214" class="small">it.tdtu.edu.vn</text>
+<path d="M220 171 L262 171" class="arrow"/><path d="M254 164 L264 171 L254 178" class="arrow"/>
+<rect x="270" y="105" width="200" height="132" rx="10" class="box"/>
+<text x="290" y="143" class="head">Normalize &amp; filter</text><text x="290" y="168" class="body">remove query/fragment</text><text x="290" y="190" class="body">skip static file types</text><text x="290" y="214" class="small">deduplicated URL edges</text>
+<path d="M472 171 L514 171" class="arrow"/><path d="M506 164 L516 171 L506 178" class="arrow"/>
+<rect x="522" y="105" width="190" height="132" rx="10" class="box"/>
+<text x="542" y="143" class="head">Edge table</text><text x="542" y="168" class="body">source → destination</text><text x="542" y="190" class="body">CSV snapshot</text><text x="542" y="214" class="small">6,373 directed links</text>
+<path d="M714 171 L756 171" class="arrow"/><path d="M748 164 L758 171 L748 178" class="arrow"/>
+<rect x="764" y="105" width="207" height="132" rx="10" class="box"/>
+<text x="784" y="143" class="head">PySpark PageRank</text><text x="784" y="168" class="body">β = 0.85 · DataFrames</text><text x="784" y="190" class="body">iterative rank updates</text><text x="784" y="214" class="small">sorted page scores</text>
+<rect x="28" y="270" width="943" height="55" rx="8" class="warn"/>
+<text x="48" y="294" class="warning">Run stopped at the 14-iteration cap: final L1 rank difference 0.0007488 remained above the 0.00001 threshold.</text>
+<text x="48" y="313" class="warning">The notebook does not establish large-scale performance; the saved graph has 423 nodes.</text>
+</svg>
